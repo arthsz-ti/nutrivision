@@ -7,13 +7,13 @@
 
 ## Equipe
 
-| Nome | RA | Responsabilidade |
-|------|----|-----------------|
-| Arthur Saraiva de Souza | 2404043 | Estrutura do projeto, configuração do ambiente |
-| Augusto dos Santos Barbosa | 2403301 | Processamento de imagem, filtros OpenCV |
-| Bruno Lombardo Souza | 2407753 | Histograma, HSV, análise de cor, segmentação |
-| Lucas Campos Citolino | 2400533 | Implementação IA (Gemini Vision), integração |
-| Lucas Gobbo Cruz | 2406898 | Interface gráfica React, dashboard |
+| Nome | Responsabilidade |
+|------|-----------------|
+| Arthur Saraiva de Souza | Estrutura do projeto, configuração do ambiente |
+| Augusto dos Santos Barbosa | Processamento de imagem, filtros OpenCV |
+| Bruno Lombardo Souza | Histograma, HSV, análise de cor, segmentação |
+| Lucas Campos Citolino | Implementação IA (Gemini Vision), integração |
+| Lucas Gobbo Cruz | Interface gráfica React, dashboard |
 
 ---
 
