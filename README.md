@@ -1,20 +1,6 @@
-> ⚠️ **Aviso:** Este é o repositório **oficial** do projeto. Para avaliação, utilize este como referência principal.
-
 # 🌿 NutriVision — Análise Nutricional de Refeições com IA
 
 > Projeto desenvolvido para a disciplina de **Computação Gráfica**
-
----
-
-## 👨‍💻 Equipe
-
-| Nome | RA |
-|---|---|
-| Arthur Saraiva de Souza | 2404043 |
-| Augusto dos Santos Barbosa | 2403301 |
-| Bruno Lombardo Souza | 2407753 |
-| Lucas Campos Citolino | 2400533 |
-| Lucas Gobbo Cruz | 2406898 |
 
 ---
 
@@ -71,8 +57,8 @@ NutriVision/
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/arthsz-ti/Nutri_Vision.git
-cd Nutri_Vision
+git clone https://github.com/arthsz-ti/nutrivision.git
+cd nutrivision
 ```
 
 ### 2. Instalar dependências (primeira vez)
@@ -120,6 +106,12 @@ Acesse: **http://localhost:5000**
 - O arquivo `.env` está no `.gitignore` e **não será enviado ao GitHub**
 - Requer conexão com internet para chamar a API do Gemini
 - O modo `DEMO_MODE=True` permite testar sem precisar de chave de API
+
+---
+
+## 👨‍💻 Equipe
+
+Arthur Saraiva de Souza, Augusto dos Santos Barbosa, Bruno Lombardo Souza, Lucas Campos Citolino e Lucas Gobbo Cruz.
 
 ---
 
